@@ -1,0 +1,12 @@
+[submodule "source/Revit.Async"]
+	path = source/Revit.Async
+	url = https://github.com/PhanCongVuDuc/Revit.Async.git
+	branch = master
+[submodule "source/Sonny.RevitExtensions"]
+	path = source/Sonny.RevitExtensions
+	url = https://github.com/PhanCongVuDuc/Sonny.RevitExtensions.git
+	branch = master
+[submodule "source/Sonny.EasyRibbon"]
+	path = source/Sonny.EasyRibbon
+	url = https://github.com/PhanCongVuDuc/Sonny.EasyRibbon.git
+	branch = main
