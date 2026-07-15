@@ -1,0 +1,112 @@
+<Window x:Class="Sonny.Application.Presentation.AdjustStructureBeam.Views.AdjustStructureBeamView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewModels="clr-namespace:Sonny.Application.Presentation.AdjustStructureBeam.ViewModels"
+        mc:Ignorable="d"
+        Title="{DynamicResource AdjustStructureBeamWindowTitle}"
+        Height="320"
+        Width="480"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen"
+        d:DataContext="{d:DesignInstance {x:Type viewModels:AdjustStructureBeamViewModel}, IsDesignTimeCreatable=True}">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <Grid Margin="0,0,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" MinWidth="220" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0"
+                           VerticalAlignment="Center"
+                           Margin="0,5">
+                    <Run Text="{DynamicResource LabelBeamWallClearance}" />
+                    <Run Text=" (" />
+                    <Run Text="{Binding DisplayUnitName, Mode=OneWay}" />
+                    <Run Text=")" />
+                </TextBlock>
+                <TextBox Grid.Row="0" Grid.Column="1"
+                         Text="{Binding BeamWallClearanceDisplay}"
+                         Margin="5,5,0,5" />
+
+                <TextBlock Grid.Row="1" Grid.Column="0"
+                           VerticalAlignment="Center"
+                           Margin="0,5">
+                    <Run Text="{DynamicResource LabelBeamPillarClearance}" />
+                    <Run Text=" (" />
+                    <Run Text="{Binding DisplayUnitName, Mode=OneWay}" />
+                    <Run Text=")" />
+                </TextBlock>
+                <TextBox Grid.Row="1" Grid.Column="1"
+                         Text="{Binding BeamPillarClearanceDisplay}"
+                         Margin="5,5,0,5" />
+
+                <TextBlock Grid.Row="2" Grid.Column="0"
+                           VerticalAlignment="Center"
+                           Margin="0,5">
+                    <Run Text="{DynamicResource LabelBeamInlineGap}" />
+                    <Run Text=" (" />
+                    <Run Text="{Binding DisplayUnitName, Mode=OneWay}" />
+                    <Run Text=")" />
+                </TextBlock>
+                <TextBox Grid.Row="2" Grid.Column="1"
+                         Text="{Binding BeamInlineGapDisplay}"
+                         Margin="5,5,0,5" />
+
+                <TextBlock Grid.Row="3" Grid.Column="0"
+                           VerticalAlignment="Center"
+                           Margin="0,5">
+                    <Run Text="{DynamicResource LabelBeamPerpendicularGap}" />
+                    <Run Text=" (" />
+                    <Run Text="{Binding DisplayUnitName, Mode=OneWay}" />
+                    <Run Text=")" />
+                </TextBlock>
+                <TextBox Grid.Row="3" Grid.Column="1"
+                         Text="{Binding BeamPerpendicularGapDisplay}"
+                         Margin="5,5,0,5" />
+
+                <TextBlock Grid.Row="4" Grid.Column="0"
+                           Text="{DynamicResource LabelBeamCornerAtPillar}"
+                           VerticalAlignment="Center"
+                           Margin="0,5" />
+                <ComboBox Grid.Row="4" Grid.Column="1"
+                          ItemsSource="{Binding BeamCornerAtPillarOptions}"
+                          SelectedItem="{Binding SelectedBeamCornerAtPillar}"
+                          Margin="5,5,0,5" />
+            </Grid>
+
+            <CheckBox Content="{DynamicResource CheckBoxExtendCornerTShapeAtPillar}"
+                      IsChecked="{Binding ExtendCornerTShapeAtPillar}"
+                      Margin="0,5" />
+            <CheckBox Content="{DynamicResource CheckBoxExtendCornerAtWall}"
+                      IsChecked="{Binding ExtendCornerAtWall}"
+                      Margin="0,5" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="1"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,10,0,0">
+            <Button Content="{DynamicResource ButtonAdjust}"
+                    Width="80"
+                    Height="30"
+                    Command="{Binding AdjustCommand}" />
+        </StackPanel>
+    </Grid>
+</Window>
