@@ -1,0 +1,31 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Window Title -->
+    <system:String x:Key="AdjustStructureBeamWindowTitle">Điều chỉnh dầm kết cấu</system:String>
+
+    <!-- Labels -->
+    <system:String x:Key="LabelBeamWallClearance">Khoảng hở dầm → tường</system:String>
+    <system:String x:Key="LabelBeamPillarClearance">Khoảng hở dầm → cột</system:String>
+    <system:String x:Key="LabelBeamInlineGap">Khe hở dầm → dầm thẳng hàng</system:String>
+    <system:String x:Key="LabelBeamPerpendicularGap">Khe hở dầm → dầm vuông góc</system:String>
+    <system:String x:Key="LabelBeamCornerAtPillar">Góc dầm tại cột</system:String>
+
+    <!-- CheckBoxes -->
+    <system:String x:Key="CheckBoxExtendCornerTShapeAtPillar">Góc / chữ T tại cột: kéo dài đến thân dầm</system:String>
+    <system:String x:Key="CheckBoxExtendCornerAtWall">Góc tại tường: kéo dài đến thân dầm</system:String>
+
+    <!-- Buttons -->
+    <system:String x:Key="ButtonAdjust">Điều chỉnh</system:String>
+
+    <!-- Pick Prompt -->
+    <system:String x:Key="PickPromptSelectColumnsAndBeams">Chọn cột và dầm</system:String>
+
+    <!-- Transaction -->
+    <system:String x:Key="TransactionAdjustBeam">Điều chỉnh dầm</system:String>
+
+    <!-- Ribbon -->
+    <system:String x:Key="Button.AdjustStructureBeam">Điều chỉnh dầm kết cấu</system:String>
+
+</ResourceDictionary>

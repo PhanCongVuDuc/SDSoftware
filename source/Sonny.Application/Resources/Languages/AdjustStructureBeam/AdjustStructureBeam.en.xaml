@@ -1,0 +1,31 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Window Title -->
+    <system:String x:Key="AdjustStructureBeamWindowTitle">Adjust structural beam</system:String>
+
+    <!-- Labels -->
+    <system:String x:Key="LabelBeamWallClearance">Beam → Wall clearance</system:String>
+    <system:String x:Key="LabelBeamPillarClearance">Beam → Pillar clearance</system:String>
+    <system:String x:Key="LabelBeamInlineGap">Beam → Beam inline gap</system:String>
+    <system:String x:Key="LabelBeamPerpendicularGap">Beam → Beam perpendicular gap</system:String>
+    <system:String x:Key="LabelBeamCornerAtPillar">Beam corner at pillar</system:String>
+
+    <!-- CheckBoxes -->
+    <system:String x:Key="CheckBoxExtendCornerTShapeAtPillar">Corner / T-shape at pillar: extend to beam body</system:String>
+    <system:String x:Key="CheckBoxExtendCornerAtWall">Corner at wall: extend to beam body</system:String>
+
+    <!-- Buttons -->
+    <system:String x:Key="ButtonAdjust">Adjust</system:String>
+
+    <!-- Pick Prompt -->
+    <system:String x:Key="PickPromptSelectColumnsAndBeams">Select columns and beams</system:String>
+
+    <!-- Transaction -->
+    <system:String x:Key="TransactionAdjustBeam">Adjust Beam</system:String>
+
+    <!-- Ribbon -->
+    <system:String x:Key="Button.AdjustStructureBeam">Adjust Structure Beam</system:String>
+
+</ResourceDictionary>

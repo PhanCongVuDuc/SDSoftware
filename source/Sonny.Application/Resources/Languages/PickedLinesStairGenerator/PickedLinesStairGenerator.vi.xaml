@@ -1,0 +1,67 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Window Title -->
+    <system:String x:Key="PickedLinesStairGeneratorWindowTitle">Tạo cầu thang từ đường 2D</system:String>
+
+    <!-- Section Headers -->
+    <system:String x:Key="SectionNumericInputs">Thông số số</system:String>
+    <system:String x:Key="SectionConnectorGeometry">Hình học liên kết</system:String>
+    <system:String x:Key="SectionTreadRiserProfile">Mặt cắt bậc / mũi bậc</system:String>
+    <system:String x:Key="SectionRun1BeginConnection">Liên kết đầu vế 1</system:String>
+    <system:String x:Key="Section2DLines">Đường 2D (chọn trên mặt bằng)</system:String>
+
+    <!-- Labels -->
+    <system:String x:Key="LabelFloorHeight">Chiều cao tầng</system:String>
+    <system:String x:Key="LabelSlabThickness">Chiều dày bản</system:String>
+    <system:String x:Key="LabelVerticalOffset">Offset đứng</system:String>
+    <system:String x:Key="LabelHorizontalOffset">Offset ngang</system:String>
+    <system:String x:Key="LabelStartTreadConnectionDepth">Độ sâu liên kết bậc đầu</system:String>
+    <system:String x:Key="LabelEndTreadConnectionDepth">Độ sâu liên kết bậc cuối</system:String>
+    <system:String x:Key="LabelNose">Mũi bậc (Nose)</system:String>
+    <system:String x:Key="LabelFillet">Bo góc (Fillet)</system:String>
+    <system:String x:Key="LabelBeginConnectionType">Kiểu liên kết đầu</system:String>
+    <system:String x:Key="LabelGroundFloorClearance">Khoảng hở sàn đất</system:String>
+    <system:String x:Key="LabelFoundationBlockLength">Chiều dài khối móng</system:String>
+    <system:String x:Key="LabelFoundationBlockDepth">Chiều sâu khối móng</system:String>
+
+    <!-- Help Text -->
+    <system:String x:Key="HelpText2DLines">Chọn đường đi (vẽ theo hướng đi), sau đó chọn mũi bậc và biên (bất kỳ thứ tự). Mũi bậc gồm cạnh sàn dưới và trên; chiều cao tầng / số mũi bậc = chiều cao mỗi bậc.</system:String>
+
+    <!-- Buttons -->
+    <system:String x:Key="ButtonPickWalkingPath">Chọn đường đi</system:String>
+    <system:String x:Key="ButtonPickRiserLines">Chọn mũi bậc</system:String>
+    <system:String x:Key="ButtonPickInnerBoundary">Chọn biên trong</system:String>
+    <system:String x:Key="ButtonPickOuterBoundary">Chọn biên ngoài</system:String>
+    <system:String x:Key="ButtonBuildStair">Tạo cầu thang</system:String>
+
+    <!-- Status -->
+    <system:String x:Key="StatusPickedCount">Đã chọn {0}</system:String>
+
+    <!-- Pick Prompts -->
+    <system:String x:Key="PickPromptWalkingPath">Chọn đường đi</system:String>
+    <system:String x:Key="PickPromptRiserLines">Chọn đường mũi bậc</system:String>
+    <system:String x:Key="PickPromptInnerBoundary">Chọn đường biên trong</system:String>
+    <system:String x:Key="PickPromptOuterBoundary">Chọn đường biên ngoài</system:String>
+
+    <!-- Warnings / Messages -->
+    <system:String x:Key="MessagePleasePickWalkingPath">Vui lòng chọn đường đi</system:String>
+    <system:String x:Key="MessagePleasePickRiserLines">Vui lòng chọn mũi bậc</system:String>
+    <system:String x:Key="MessagePleasePickInnerBoundary">Vui lòng chọn biên trong</system:String>
+    <system:String x:Key="MessagePleasePickOuterBoundary">Vui lòng chọn biên ngoài</system:String>
+    <system:String x:Key="MessagePleaseRepickWalkingPathForLevels">Vui lòng chọn lại đường đi trên mặt bằng để lấy level</system:String>
+    <system:String x:Key="MessageActiveViewMustBeFloorPlan">View hiện tại phải là mặt bằng để lấy level cầu thang</system:String>
+    <system:String x:Key="MessageNoLevelAboveFloorPlan">Không tìm thấy level phía trên level mặt bằng hiện tại</system:String>
+    <system:String x:Key="MessageFloorHeightTooSmall">Chiều cao tầng quá nhỏ. Vui lòng nhập giá trị hợp lệ.</system:String>
+    <system:String x:Key="MessageLevelBottomRequired">Cần có LevelBottom.</system:String>
+    <system:String x:Key="MessageLevelTopRequired">Cần có LevelTop.</system:String>
+
+    <!-- Transactions -->
+    <system:String x:Key="TransactionCreateStair">Tạo cầu thang</system:String>
+    <system:String x:Key="TransactionNewStairs">Cầu thang mới</system:String>
+
+    <!-- Ribbon -->
+    <system:String x:Key="Button.PickedLinesStairGenerator">Tạo cầu thang từ đường 2D</system:String>
+
+</ResourceDictionary>
