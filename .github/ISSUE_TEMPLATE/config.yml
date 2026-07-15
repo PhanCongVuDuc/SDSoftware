@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or Discussion
+    url: https://github.com/PhanCongVuDuc/Sonny/discussions
+    about: Ask questions or start a discussion about Sonny
+  - name: Security Vulnerability
+    url: https://github.com/PhanCongVuDuc/Sonny/issues/new?labels=security
+    about: Report a security vulnerability (please use private communication, not public issues)
+
